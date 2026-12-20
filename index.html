@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Heft — See where your disk space went</title>
   <meta name="description" content="Heft is a fast, private disk usage analyzer for Mac. Ranked bars and Finder-style columns instead of treemaps, plus plain-language insights about what is safe to remove.">
-  <link rel="canonical" href="https://factoriato.github.io/heft-page/">
+  <link rel="canonical" href="https://factoriato.com/heft/">
+  <script>if (location.hostname === "factoriato.github.io") location.replace("https://factoriato.com/heft/" + location.search + location.hash);</script>
 
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141518" media="(prefers-color-scheme: dark)">
@@ -15,15 +16,15 @@
   <meta property="og:site_name" content="Heft">
   <meta property="og:title" content="Heft — See where your disk space went">
   <meta property="og:description" content="A disk usage analyzer you can read in seconds. Ranked bars, Finder-style columns and plain-language advice on what is safe to remove. Fully local.">
-  <meta property="og:url" content="https://factoriato.github.io/heft-page/">
-  <meta property="og:image" content="https://factoriato.github.io/heft-page/assets/og-image.png">
+  <meta property="og:url" content="https://factoriato.com/heft/">
+  <meta property="og:image" content="https://factoriato.com/heft/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Heft app icon next to the Explore view showing ranked bars of disk usage">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Heft — See where your disk space went">
   <meta name="twitter:description" content="A disk usage analyzer you can read in seconds. Ranked bars, Finder-style columns and plain-language advice on what is safe to remove.">
-  <meta name="twitter:image" content="https://factoriato.github.io/heft-page/assets/og-image.png">
+  <meta name="twitter:image" content="https://factoriato.com/heft/assets/og-image.png">
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
@@ -33,6 +34,8 @@
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <script src="main.js" defer></script>
+  <script src="/buy/config.js" defer></script>
+  <script src="/buy/buy.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -384,7 +387,7 @@
 
     <!-- Pricing -->
     <section class="section" id="pricing" aria-labelledby="pricing-title">
-      <div class="container">
+      <div class="container" data-buy="heft">
         <header class="section-head reveal">
           <p class="kicker">Pricing</p>
           <h2 id="pricing-title">Seeing everything is free.</h2>
@@ -409,7 +412,7 @@
               <h3>Heft Pro</h3>
               <span class="tag tag-accent">One-time</span>
             </div>
-            <p class="price"><span class="amount">$5</span> <span class="per">once</span></p>
+            <p class="price"><span class="amount">$4.99</span> <span class="per">once</span></p>
             <p class="plan-desc">Pay once, yours forever. All future updates included.</p>
             <ul class="checks">
               <li><strong>Everything in Free</strong>, plus:</li>
@@ -420,7 +423,28 @@
               <li>One-click cleanup from insights</li>
               <li>Export to CSV and JSON</li>
             </ul>
-            <button class="btn btn-primary btn-block" type="button" disabled aria-disabled="true">Coming soon</button>
+            <button class="btn btn-primary btn-block" type="button" data-checkout disabled>Buy Heft Pro</button>
+            <p class="buy-status" data-status role="status"></p>
+          </div>
+        </div>
+        <p class="price-note reveal">Price in US dollars; the checkout shows it in your currency and adds tax where it applies. 14-day refund, no questions asked. Sold by Factoriato through Paddle, our reseller and Merchant of Record: see the <a href="https://factoriato.com/terms/">Terms</a>, <a href="https://factoriato.com/privacy/">Privacy Policy</a> and <a href="https://factoriato.com/refunds/">Refund Policy</a>. Bought Heft in the Mac App Store? Buy Pro inside the app instead.</p>
+
+        <div class="buy-done" data-step="done" hidden>
+          <h3>Thank you!</h3>
+          <p data-done-text>Your license is being prepared…</p>
+          <div class="license-box" data-license-box hidden>
+            <label for="license-text">Your Heft Pro license</label>
+            <textarea id="license-text" readonly rows="4" data-license></textarea>
+            <p class="license-actions">
+              <button class="btn btn-primary" type="button" data-copy>Copy license</button>
+              <button class="btn btn-ghost" type="button" data-download>Download as a file</button>
+            </p>
+            <ol class="buy-steps">
+              <li>In Heft, open <strong>Settings › Heft Pro</strong> and choose <strong>Enter license…</strong></li>
+              <li>Paste the license, or open the downloaded file.</li>
+              <li>Pro unlocks at once and works offline from then on.</li>
+            </ol>
+            <p class="buy-small">Keep this license: it&rsquo;s yours for good. Lost it? Get it again on <a href="https://factoriato.com/license/">Find my license</a> with your email and this order ID: <code data-txn></code></p>
           </div>
         </div>
       </div>
@@ -500,12 +524,15 @@
         <img src="assets/icons/favicon-64.png" alt="" width="24" height="24">
         <span>Heft</span>
       </a>
-      <p class="muted">© 2026 Monkiato</p>
+      <p class="muted">© 2026 Factoriato</p>
       <ul class="footer-links">
         <li><a href="#features">Features</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="https://github.com/factoriato/heft-page">GitHub</a></li>
+        <li><a href="https://factoriato.com/terms/">Terms</a></li>
+        <li><a href="https://factoriato.com/privacy/">Privacy</a></li>
+        <li><a href="https://factoriato.com/refunds/">Refunds</a></li>
+        <li><a href="https://factoriato.com/license/">Find my license</a></li>
       </ul>
     </div>
   </footer>

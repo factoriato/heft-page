@@ -8,7 +8,7 @@
 A fast, minimalist disk usage analyzer for macOS, with ranked bars instead of treemaps and plain-language advice on what's safe to remove.</p>
 
 <p align="center">
-  <a href="https://factoriato.github.io/heft-page/"><strong>Website</strong></a>
+  <a href="https://factoriato.com/heft/"><strong>Website</strong></a>
 </p>
 
 ---
@@ -57,6 +57,6 @@ Pro is a single one-time purchase: no subscription and no expiration, and all fu
 
 ## About this repository
 
-This repository hosts Heft's public website ([factoriato.github.io/heft-page](https://factoriato.github.io/heft-page/)), deployed with GitHub Pages. The app itself is developed in a separate repository.
+This repository hosts Heft's public website, served at [factoriato.com/heft](https://factoriato.com/heft/) (the server's deploy script copies it into the factoriato.com site) and also published by GitHub Pages, whose copy redirects to factoriato.com. The Buy Heft Pro button uses the shared checkout scripts at `factoriato.com/buy/` (config and Paddle settings live in the factoriato repository). The app itself is developed in a separate repository.
 
 © 2026 Monkiato. All rights reserved.
