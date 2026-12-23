@@ -13,9 +13,8 @@ A fast, minimalist disk usage analyzer for macOS, with ranked bars instead of tr
 
 ---
 
-> ### 🚧 In development, coming soon to the Mac App Store
-> Heft isn't available for download yet. The first release is being prepared for the **Mac App Store**. A Windows version will follow later.
-> This page will link to the App Store as soon as Heft is published.
+> ### ⬇️ [Download Heft for Mac](https://github.com/factoriato/heft-page/releases/latest/download/Heft.dmg)
+> Free, for macOS 13 or later, Apple Silicon and Intel. Heft isn't notarized by Apple yet: the first time you open it, allow it in **System Settings › Privacy & Security › Open Anyway**. All versions are on the [Releases](https://github.com/factoriato/heft-page/releases) page. A Windows version will follow later.
 
 ---
 
@@ -57,6 +56,6 @@ Pro is a single one-time purchase: no subscription and no expiration, and all fu
 
 ## About this repository
 
-This repository hosts Heft's public website, served at [factoriato.com/heft](https://factoriato.com/heft/) (the server's deploy script copies it into the factoriato.com site) and also published by GitHub Pages, whose copy redirects to factoriato.com. The Buy Heft Pro button uses the shared checkout scripts at `factoriato.com/buy/` (config and Paddle settings live in the factoriato repository). The app itself is developed in a separate repository.
+This repository hosts Heft's public website, served at [factoriato.com/heft](https://factoriato.com/heft/) (the server's deploy script copies it into the factoriato.com site) and also published by GitHub Pages, whose copy redirects to factoriato.com. The Buy Heft Pro button uses the shared checkout scripts at `factoriato.com/buy/` (config and Paddle settings live in the factoriato repository). The app itself is developed in a separate repository; its releases (the DMG and the auto-update files) are published as [releases of this repository](https://github.com/factoriato/heft-page/releases) so they can be downloaded publicly.
 
 © 2026 Monkiato. All rights reserved.
